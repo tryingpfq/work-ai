@@ -1,0 +1,24 @@
+{
+    "name": "snake-game-web",
+    "version": "1.0.0",
+    "description": "网页版贪吃蛇游戏 - 包含用户认证和排行榜功能",
+    "main": "backend/server.js",
+    "scripts": {
+        "start": "node backend/server.js",
+        "dev": "node backend/server.js"
+    },
+    "keywords": [
+        "snake",
+        "game",
+        "web"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "bcryptjs": "^2.4.3",
+        "jsonwebtoken": "^9.0.2",
+        "sql.js": "^1.10.2",
+        "cors": "^2.8.5"
+    }
+}

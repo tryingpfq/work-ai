@@ -1,0 +1,26 @@
+# 依赖目录
+node_modules/
+
+# 数据库文件
+*.sqlite
+backend/database.sqlite
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 临时文件
+tmp/
+temp/
